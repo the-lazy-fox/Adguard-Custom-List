@@ -41,8 +41,8 @@ half the rules of the last build (`stats.json`), stops the build and the
 published list stays as it was. Only HTTPS sources are accepted, downloads are
 capped at 64 MB, and the file is rewritten only when the rules change.
 
-The GitHub workflow runs the tests, then the build, every day at 03:17 UTC
-(and on demand from the Actions tab), and commits the list when it changed.
+The GitHub workflow runs the tests, then the build, every 6 hours (and on
+demand from the Actions tab), and commits the list when it changed.
 
 ## Change the lists
 
@@ -60,9 +60,14 @@ python3 -m unittest discover -s tests
 
 ## Licence
 
-GPL-3.0, like every source list:
+GPL-3.0. A list is absorbed only when its licence allows it (GPL-3.0, MIT,
+Unlicense or CC0); the others stay direct lists in AdGuard Home. Sources:
 [HaGeZi DNS blocklists](https://github.com/hagezi/dns-blocklists),
 [AdGuard SDNS filter](https://github.com/AdguardTeam/AdGuardSDNSFilter) and
-[uBlock Origin assets](https://github.com/uBlockOrigin/uAssets), served through
+[uBlock Origin assets](https://github.com/uBlockOrigin/uAssets),
+[AWAvenue Ads Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule),
+[Scam Blocklist](https://github.com/durablenapkin/scamblocklist),
+[NoCoin](https://github.com/hoshsadiq/adblock-nocoin-list) and
+[ShadowWhisperer BlockLists](https://github.com/ShadowWhisperer/BlockLists), served through
 [AdGuard's HostlistsRegistry](https://github.com/AdguardTeam/HostlistsRegistry).
 The header of the list names every source.

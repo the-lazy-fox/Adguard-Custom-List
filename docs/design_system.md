@@ -22,7 +22,7 @@ python3 build.py [--config config.json] [--output adguard-custom-list.txt] [--st
 
 - Adblock syntax, UTF-8, LF line endings, final newline.
 - Header lines start with `! `, in this order: Title, Description, Homepage,
-  License, Last modified (ISO 8601 UTC, minutes), Expires (`1 day`), Number of
+  License, Last modified (ISO 8601 UTC, minutes), Expires (`6 hours`), Number of
   entries, then `! Source: <name> | <url> | <licence>` per gap source and
   `! Covered: <name> | <url>` per covered list.
 - Rules: `||hostname^` (name and subdomains) or `|hostname^` (name only),

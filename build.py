@@ -163,8 +163,8 @@ def render_rules(suffix: set[str], exact: set[str]) -> list[str]:
 
 def render(rules: list[str], cfg: dict[str, Any], now: datetime) -> str:
     head = [f"! Title: {TITLE}", f"! Description: {DESCRIPTION}", f"! Homepage: {HOMEPAGE}",
-            "! License: GPL-3.0 (derived from the GPL-3.0 sources below)",
-            f"! Last modified: {now.strftime('%Y-%m-%dT%H:%MZ')}", "! Expires: 1 day",
+            "! License: GPL-3.0 (sources below: GPL-3.0, MIT or Unlicense)",
+            f"! Last modified: {now.strftime('%Y-%m-%dT%H:%MZ')}", "! Expires: 6 hours",
             f"! Number of entries: {len(rules)}"]
     head += [f"! Source: {s['name']} | {s['url']} | {s['license']}" for s in cfg["gap_sources"]]
     head += [f"! Covered: {s['name']} | {s['url']}" for s in cfg["covered"]]

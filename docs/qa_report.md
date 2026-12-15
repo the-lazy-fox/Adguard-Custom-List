@@ -33,7 +33,12 @@ Live run (2026-12-15 21:57 local):
 [ok] adguard-custom-list.txt: 214 rules (written)
 ```
 
-A second run printed `214 rules (unchanged)`. A DNS spot check on the owner's
+A second run printed `214 rules (unchanged)`.
+
+Increment (same day): 7 active lists with less than half unique rules
+(Samsung, Apple, AWAvenue, Scam, Badware Hoster, ShadowWhisperer Malware,
+NoCoin) moved to the gap sources, schedule every 6 hours. 21/21 tests, live
+build 7,509 rules. A DNS spot check on the owner's
 primary server showed 3 of 4 sampled names answered today (not blocked by the
 remaining lists), so the list adds real coverage; the fourth is caught by a
 pattern rule the builder does not interpret, which only makes the list

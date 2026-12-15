@@ -23,10 +23,16 @@ against local HTTP fixtures and once against the live sources.
 - Output `adguard-custom-list.txt` at the repository root, served by
   `raw.githubusercontent.com` (the repository is public so AdGuard Home can
   download it without credentials).
-- Licence GPL-3.0: every source list is GPL-3.0 (HaGeZi dns-blocklists,
-  AdguardTeam/AdGuardSDNSFilter, uBlockOrigin/uAssets, served through
-  AdguardTeam/HostlistsRegistry); the header names each source.
-- Schedule: once a day at 03:17 UTC, plus a manual run.
+- Licence GPL-3.0. A list is absorbed as a gap source only when its licence
+  allows redistribution in a GPL-3.0 work: GPL-3.0, MIT, Unlicense or CC0,
+  checked on the source repository. Lists under another or no licence
+  (Dandelicence, non-commercial, none stated) stay direct lists in AdGuard
+  Home. The header names each source and its licence.
+- Policy (owner, 2026-12-15): widest coverage; an active list whose rules are
+  mostly also in the other lists (less than half unique) moves into this list
+  when its licence allows; big lists with frequent updates stay direct.
+- Schedule: every 6 hours (03:17, 09:17, 15:17, 21:17 UTC), plus a manual run,
+  so absorbed threat lists stay about as fresh as AdGuard's own updates.
 - Rule semantics follow AdGuard's DNS filtering syntax
   (KnowledgeBaseDNS, `docs/general/dns-filtering-syntax.md`):
   `||example.org^` blocks the name and its subdomains; `example.org`,

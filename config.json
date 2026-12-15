@@ -17,10 +17,6 @@
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_18.txt"
     },
     {
-      "name": "ShadowWhisperer Malware",
-      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_42.txt"
-    },
-    {
       "name": "Phishing URL Blocklist (PhishTank and OpenPhish)",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_30.txt"
     },
@@ -49,10 +45,6 @@
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_57.txt"
     },
     {
-      "name": "HaGeZi Badware Hoster",
-      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_55.txt"
-    },
-    {
       "name": "HaGeZi Allowlist Referral",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_45.txt"
     },
@@ -61,32 +53,12 @@
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_31.txt"
     },
     {
-      "name": "Scam Blocklist by DurableNapkin",
-      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_10.txt"
-    },
-    {
-      "name": "AWAvenue Ads Rule",
-      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_53.txt"
-    },
-    {
       "name": "Dandelion Sprout Anti Push Notifications",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_39.txt"
     },
     {
-      "name": "NoCoin Filter List",
-      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_8.txt"
-    },
-    {
-      "name": "HaGeZi Samsung Tracker",
-      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_61.txt"
-    },
-    {
       "name": "Perflyst and Dandelion Sprout Smart-TV",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_7.txt"
-    },
-    {
-      "name": "HaGeZi Apple Tracker",
-      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_67.txt"
     },
     {
       "name": "HaGeZi DNS Rebind Protection",
@@ -111,6 +83,41 @@
     {
       "name": "HaGeZi Windows/Office Tracker",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_63.txt",
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "ShadowWhisperer Malware",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_42.txt",
+      "license": "Unlicense"
+    },
+    {
+      "name": "HaGeZi Badware Hoster",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_55.txt",
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "Scam Blocklist by DurableNapkin",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_10.txt",
+      "license": "MIT"
+    },
+    {
+      "name": "AWAvenue Ads Rule",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_53.txt",
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "NoCoin Filter List",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_8.txt",
+      "license": "MIT"
+    },
+    {
+      "name": "HaGeZi Samsung Tracker",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_61.txt",
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "HaGeZi Apple Tracker",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_67.txt",
       "license": "GPL-3.0"
     }
   ]

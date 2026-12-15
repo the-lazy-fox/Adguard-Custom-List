@@ -9,6 +9,7 @@ Date: 2026-12-15.
 | Tests | `python3 -m unittest discover -s tests` | 21 tests passed | see below |
 | Dependencies | none at run time (standard library only) | nothing to audit | none |
 | Private data | grep for addresses, domains, tokens of the owner's site | none | none |
+| Licences of absorbed lists | GitHub licence of each source repository | GPL-3.0, MIT, Unlicense | Dandelicence and unstated licences kept as direct lists |
 | Live build | `python3 build.py` | 24 covered lists, 3 gap sources, 214 rules, about 7 s | lists of exceptions only, and lists of special rules only, were read as empty and stopped the build: the size guard now counts every rule line; AdGuard's popup list writes blocks as `$dnsrewrite=ad-block.dns.adguard.com`, now read as a block |
 
 ## Security review
