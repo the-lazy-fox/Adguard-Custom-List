@@ -1,0 +1,21 @@
+[project]
+name = "adguard-custom-list"
+version = "1.0.0"
+description = "AdGuard Home blocklist built from the gap left by retired, overlapping lists"
+requires-python = ">=3.12"
+license = "GPL-3.0-only"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "S", "RUF"]
+ignore = ["S101"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S603", "S310"]
+
+[tool.mypy]
+strict = true
+files = ["build.py"]

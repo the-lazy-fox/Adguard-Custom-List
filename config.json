@@ -1,0 +1,117 @@
+{
+  "covered": [
+    {
+      "name": "AdGuard DNS filter",
+      "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt"
+    },
+    {
+      "name": "HaGeZi Threat Intelligence Feeds",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_44.txt"
+    },
+    {
+      "name": "HaGeZi Pro++",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_51.txt"
+    },
+    {
+      "name": "Phishing Army",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_18.txt"
+    },
+    {
+      "name": "ShadowWhisperer Malware",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_42.txt"
+    },
+    {
+      "name": "Phishing URL Blocklist (PhishTank and OpenPhish)",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_30.txt"
+    },
+    {
+      "name": "The Big List of Hacked Malware Web Sites",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_9.txt"
+    },
+    {
+      "name": "Dandelion Sprout Anti-Malware",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_12.txt"
+    },
+    {
+      "name": "HaGeZi URL Shortener",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_68.txt"
+    },
+    {
+      "name": "Malicious URL Blocklist (URLHaus)",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_11.txt"
+    },
+    {
+      "name": "HaGeZi DynDNS",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_54.txt"
+    },
+    {
+      "name": "ShadowWhisperer Dating",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_57.txt"
+    },
+    {
+      "name": "HaGeZi Badware Hoster",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_55.txt"
+    },
+    {
+      "name": "HaGeZi Allowlist Referral",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_45.txt"
+    },
+    {
+      "name": "Stalkerware Indicators",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_31.txt"
+    },
+    {
+      "name": "Scam Blocklist by DurableNapkin",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_10.txt"
+    },
+    {
+      "name": "AWAvenue Ads Rule",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_53.txt"
+    },
+    {
+      "name": "Dandelion Sprout Anti Push Notifications",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_39.txt"
+    },
+    {
+      "name": "NoCoin Filter List",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_8.txt"
+    },
+    {
+      "name": "HaGeZi Samsung Tracker",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_61.txt"
+    },
+    {
+      "name": "Perflyst and Dandelion Sprout Smart-TV",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_7.txt"
+    },
+    {
+      "name": "HaGeZi Apple Tracker",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_67.txt"
+    },
+    {
+      "name": "HaGeZi DNS Rebind Protection",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_71.txt"
+    },
+    {
+      "name": "Dandelion Sprout Game Console Adblock",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_6.txt"
+    }
+  ],
+  "gap_sources": [
+    {
+      "name": "uBlock filters - Badware risks",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_50.txt",
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "AdGuard DNS Popup Hosts filter",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_59.txt",
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "HaGeZi Windows/Office Tracker",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_63.txt",
+      "license": "GPL-3.0"
+    }
+  ]
+}

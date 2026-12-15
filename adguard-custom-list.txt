@@ -1,0 +1,249 @@
+! Title: Adguard Custom List
+! Description: Domains of retired, overlapping lists that no list still in use blocks.
+! Homepage: https://github.com/the-lazy-fox/Adguard-Custom-List
+! License: GPL-3.0 (derived from the GPL-3.0 sources below)
+! Last modified: 2026-12-15T20:57Z
+! Expires: 1 day
+! Number of entries: 214
+! Source: uBlock filters - Badware risks | https://adguardteam.github.io/HostlistsRegistry/assets/filter_50.txt | GPL-3.0
+! Source: AdGuard DNS Popup Hosts filter | https://adguardteam.github.io/HostlistsRegistry/assets/filter_59.txt | GPL-3.0
+! Source: HaGeZi Windows/Office Tracker | https://adguardteam.github.io/HostlistsRegistry/assets/filter_63.txt | GPL-3.0
+! Covered: AdGuard DNS filter | https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt
+! Covered: HaGeZi Threat Intelligence Feeds | https://adguardteam.github.io/HostlistsRegistry/assets/filter_44.txt
+! Covered: HaGeZi Pro++ | https://adguardteam.github.io/HostlistsRegistry/assets/filter_51.txt
+! Covered: Phishing Army | https://adguardteam.github.io/HostlistsRegistry/assets/filter_18.txt
+! Covered: ShadowWhisperer Malware | https://adguardteam.github.io/HostlistsRegistry/assets/filter_42.txt
+! Covered: Phishing URL Blocklist (PhishTank and OpenPhish) | https://adguardteam.github.io/HostlistsRegistry/assets/filter_30.txt
+! Covered: The Big List of Hacked Malware Web Sites | https://adguardteam.github.io/HostlistsRegistry/assets/filter_9.txt
+! Covered: Dandelion Sprout Anti-Malware | https://adguardteam.github.io/HostlistsRegistry/assets/filter_12.txt
+! Covered: HaGeZi URL Shortener | https://adguardteam.github.io/HostlistsRegistry/assets/filter_68.txt
+! Covered: Malicious URL Blocklist (URLHaus) | https://adguardteam.github.io/HostlistsRegistry/assets/filter_11.txt
+! Covered: HaGeZi DynDNS | https://adguardteam.github.io/HostlistsRegistry/assets/filter_54.txt
+! Covered: ShadowWhisperer Dating | https://adguardteam.github.io/HostlistsRegistry/assets/filter_57.txt
+! Covered: HaGeZi Badware Hoster | https://adguardteam.github.io/HostlistsRegistry/assets/filter_55.txt
+! Covered: HaGeZi Allowlist Referral | https://adguardteam.github.io/HostlistsRegistry/assets/filter_45.txt
+! Covered: Stalkerware Indicators | https://adguardteam.github.io/HostlistsRegistry/assets/filter_31.txt
+! Covered: Scam Blocklist by DurableNapkin | https://adguardteam.github.io/HostlistsRegistry/assets/filter_10.txt
+! Covered: AWAvenue Ads Rule | https://adguardteam.github.io/HostlistsRegistry/assets/filter_53.txt
+! Covered: Dandelion Sprout Anti Push Notifications | https://adguardteam.github.io/HostlistsRegistry/assets/filter_39.txt
+! Covered: NoCoin Filter List | https://adguardteam.github.io/HostlistsRegistry/assets/filter_8.txt
+! Covered: HaGeZi Samsung Tracker | https://adguardteam.github.io/HostlistsRegistry/assets/filter_61.txt
+! Covered: Perflyst and Dandelion Sprout Smart-TV | https://adguardteam.github.io/HostlistsRegistry/assets/filter_7.txt
+! Covered: HaGeZi Apple Tracker | https://adguardteam.github.io/HostlistsRegistry/assets/filter_67.txt
+! Covered: HaGeZi DNS Rebind Protection | https://adguardteam.github.io/HostlistsRegistry/assets/filter_71.txt
+! Covered: Dandelion Sprout Game Console Adblock | https://adguardteam.github.io/HostlistsRegistry/assets/filter_6.txt
+!
+||741.net^
+||activexsportswear.com^
+||activity.windows.com^
+||ado.wish-best.com^
+||adsrv.me^
+||adtrk20.com^
+||airartapt.site^
+||aisipc.net^
+||amehuns.cc^
+||applicationinsights.azure.com^
+||apps-chrome-zh.hl.cn^
+||apps-google-hl.hl.cn^
+||aquo.online^
+||arc.msn.com^
+||armour-inc-down.net^
+||asliceza.org^
+||atchm.net^
+||auth-code-verif.beer^
+||bandizip.net^
+||bebreloomr.com^
+||best4fuck.com^
+||bibinha.com^
+||biscottirbh.lol^
+||bnbc-onay-sayfasi-global.smtp-host.de^
+||changelly.casa^
+||changelly.cyou^
+||changenow-exchange.org^
+||changenow-io.us^
+||changenow-swap.org^
+||cjs-diagnostics-office-com-gvdhgwfwbbfsd9g3.z01.azurefd.net^
+||claude-ai.cyou^
+||cleandev.cc^
+||cleanmymacos.org^
+||click2m.org^
+||cloudflare-check.net^
+||cn-wps-zh.com.cn^
+||cnzh-google-apps.hl.cn^
+||coinomi.co.com^
+||cra-ttine.site^
+||cra-ttine.tech^
+||crimsonmods.cc^
+||dailyreports.info^
+||deepseekk.com.cn^
+||deltaexecutor.io^
+||diagnostics-eudb.office.com^
+||diagnostics.office.com^
+||dm.html.net^
+||docs163.com^
+||dy-qishuimusic.hl.cn^
+||e621.bet^
+||easybit.site^
+||ecpms.net^
+||electrum-data.cc^
+||embols.com^
+||espncdn.shop^
+||events.data.microsoft.com^
+||events.data.trafficmanager.net^
+||facevideosc.com^
+||family-simulators.com^
+||family-simulators.io^
+||familyfornicate.com^
+||familysimulatorgame.com^
+||fanbox.autos^
+||fanbox.help^
+||featherswallet.org^
+||ff-exchange.space^
+||ff-io.cc^
+||fixedfloat.ca^
+||fixfloat.vip^
+||fluentcleaner.org^
+||fr-dustreaming.com^
+||fusebox-elavon.org^
+||getalia.org^
+||getma.tech^
+||gf-qishuiapp.com.cn^
+||ggooglle-chrrome.com.cn^
+||git44share.quest^
+||go.hackmodsapk.com^
+||googgle-chrrome.hl.cn^
+||google-ch-chrome.com.cn^
+||google-chrrome-zh.hl.cn^
+||google-zhcn-chrome.com.cn^
+||gotohouse2.cc^
+||graettingerlaw.com^
+||h4g3z1-native-winoffice.web.app^
+||happy468.net^
+||hhsp2.com^
+||hoka-uk.com^
+||host9.link^
+||hostt.link^
+||infinityweet.me^
+||infintytweet.me^
+||iwinprize.xyz^
+||jup-dex.org^
+||keepsclean.com^
+||kmspico-official.xyz^
+||kmspicoativador.org^
+||kuhoot.it^
+||laserveradedomaina.com^
+||ldgerlive.us^
+||legderhealth.com^
+||linkbrawlstars.store^
+||lline.com.cn^
+||location.live.net^
+||logatera.net^
+||logatera.work^
+||lucky-bet.site^
+||m-i4.cn^
+||madnna.net^
+||maigris.com^
+||match-mate.net^
+||mgmylc.cc^
+||microsoft-update.support^
+||mirusiru.online^
+||mmdem.net^
+||mmkat.net^
+||mon-mrlay-suivi.com^
+||monogonzalez.com^
+||mozime.com^
+||mu-qishuimusic.com.cn^
+||my-exodus.co.uk^
+||mybach.xyz^
+||myshielstore.xyz^
+||newgitgerto.xyz^
+||newsbreakshere.com^
+||nexus.officeapps.live.com^
+||nexusrules.live.com^
+||nexusrules.officeapps.live.com^
+||oclasrv.com^
+||office-wps-hl.hl.cn^
+||ofgogoatan.com^
+||olp.snapdesexe.com^
+||orca-finance.org^
+||pakok.net^
+||pccare-360.cn^
+||pondmart.shop^
+||profitablecpmnetwork.com^
+||qishmusic.com.cn^
+||qishui-yinle.hl.cn^
+||qishui-zn.hl.cn^
+||qishuide.com.cn^
+||qishuiq.com.cn^
+||qishuui.com.cn^
+||ray-dium.cyou^
+||readyf1.click^
+||riseecore.site^
+||rosarios.cloud^
+||s3blog.org^
+||sagou.com.cn^
+||scotanomect.cc^
+||scotlacomp.cc^
+||self-events-data.trafficmanager.net^
+||senditcloud.com^
+||shrtweb.site^
+||shuru-baidu.com.cn^
+||shurufa-sogou.org.cn^
+||simplesvvap.lol^
+||simplesvvvap.cyou^
+||simpleswap.casa^
+||simpleswap.cyou^
+||simplswap.org^
+||slabshookwasted.com^
+||slb3cr9dx9.jp^
+||sma-lita.site^
+||smapp.work^
+||sokuh.net^
+||sougoupy.com.cn^
+||sparrowwallef.com^
+||sportstreams.xyz^
+||stb-media.xyz^
+||stinglebom.cc^
+||studio-obs.net^
+||sushi-swap.org^
+||sydneygfpink.com^
+||tada10ve.jp^
+||timesroadmapwed.com^
+||tlootas.org^
+||todesk.ac.cn^
+||todesk.im^
+||trackerredirect.online^
+||trezor-uk.at^
+||trezordevices.io^
+||ukokjxfbdqwffmuvsd.jp^
+||update-protection.com^
+||urbanproxy.eu^
+||urtyert.com^
+||us13webzoom.us^
+||useraccount-connect-chainswap.cc^
+||v2-dexscreener.cc^
+||vencord.cc^
+||vexwin.gl^
+||video-watch1.com^
+||viewmoregirls.com^
+||viiadr.com^
+||vipsunglassesindia.in^
+||voxtribune.com^
+||vqydliiyda.net^
+||webair-whatsapp.com^
+||webzoom.us^
+||win-global-asimov-leafs-events-data.trafficmanager.net^
+||wpp-wps.cn^
+||wps.ac.cn^
+||ww-qishui.com.cn^
+||xaiofficial.ai^
+||xgram.asia^
+||xsapd.19slot-ph.com^
+||yautube.com^
+||yd-fanyi.hl.cn^
+||z-library.cc^
+||zh-googlle-chrome.hl.cn^
+||zhcn-googele.hl.cn^
+||zlibrary.st^
+||zmaka.net^
+||ztdog.com^

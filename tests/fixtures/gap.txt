@@ -1,0 +1,11 @@
+! Title: gap fixture
+||tracker.example.com^
+||sub.ads.example.net^
+||new.example.org^
+||deep.new.example.org^
+|exact.example.org^
+||exact.example.org^
+||cdn.allowed.example.com^
+0.0.0.0 hosts-only.example.io
+||rewrite.example.org^$dnsrewrite=1.2.3.4
+/regex[0-9]/

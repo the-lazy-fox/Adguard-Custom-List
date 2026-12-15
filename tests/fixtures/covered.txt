@@ -1,0 +1,5 @@
+! Title: covered fixture
+||tracker.example.com^
+||ads.example.net^
+exact.example.org
+@@||allowed.example.com^
