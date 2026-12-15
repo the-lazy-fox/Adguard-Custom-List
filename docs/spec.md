@@ -24,7 +24,7 @@ against local HTTP fixtures and once against the live sources.
   `raw.githubusercontent.com` (the repository is public so AdGuard Home can
   download it without credentials).
 - Licence GPL-3.0. A list is absorbed as a gap source only when its licence
-  allows redistribution in a GPL-3.0 work: GPL-3.0, MIT, Unlicense or CC0,
+  allows redistribution in a GPL-3.0 work: GPL-3.0, MPL-2.0, MIT, Unlicense or CC0,
   checked on the source repository. Lists under another or no licence
   (Dandelicence, non-commercial, none stated) stay direct lists in AdGuard
   Home. The header names each source and its licence.

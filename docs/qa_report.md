@@ -43,3 +43,7 @@ primary server showed 3 of 4 sampled names answered today (not blocked by the
 remaining lists), so the list adds real coverage; the fourth is caught by a
 pattern rule the builder does not interpret, which only makes the list
 slightly larger than needed.
+
+Increment 2 (same day): OISD Big, 1Hosts Lite and Steven Black absorbed
+(mostly duplicates, licences GPL-3.0, MPL-2.0, MIT). 21/21 tests, live build
+90,191 rules, 2 MB.

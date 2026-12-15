@@ -119,6 +119,21 @@
       "name": "HaGeZi Apple Tracker",
       "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_67.txt",
       "license": "GPL-3.0"
+    },
+    {
+      "name": "OISD Blocklist Big",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_27.txt",
+      "license": "GPL-3.0"
+    },
+    {
+      "name": "1Hosts (Lite)",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_24.txt",
+      "license": "MPL-2.0"
+    },
+    {
+      "name": "Steven Black's List",
+      "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_33.txt",
+      "license": "MIT"
     }
   ]
 }

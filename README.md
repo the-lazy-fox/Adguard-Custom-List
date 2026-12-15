@@ -60,14 +60,16 @@ python3 -m unittest discover -s tests
 
 ## Licence
 
-GPL-3.0. A list is absorbed only when its licence allows it (GPL-3.0, MIT,
-Unlicense or CC0); the others stay direct lists in AdGuard Home. Sources:
+GPL-3.0. A list is absorbed only when its licence allows it (GPL-3.0, MPL-2.0,
+MIT, Unlicense or CC0); the others stay direct lists in AdGuard Home. Sources:
 [HaGeZi DNS blocklists](https://github.com/hagezi/dns-blocklists),
 [AdGuard SDNS filter](https://github.com/AdguardTeam/AdGuardSDNSFilter) and
 [uBlock Origin assets](https://github.com/uBlockOrigin/uAssets),
 [AWAvenue Ads Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule),
 [Scam Blocklist](https://github.com/durablenapkin/scamblocklist),
-[NoCoin](https://github.com/hoshsadiq/adblock-nocoin-list) and
+[NoCoin](https://github.com/hoshsadiq/adblock-nocoin-list),
+[OISD](https://oisd.nl/), [1Hosts](https://github.com/badmojr/1Hosts),
+[Steven Black hosts](https://github.com/StevenBlack/hosts) and
 [ShadowWhisperer BlockLists](https://github.com/ShadowWhisperer/BlockLists), served through
 [AdGuard's HostlistsRegistry](https://github.com/AdguardTeam/HostlistsRegistry).
 The header of the list names every source.
